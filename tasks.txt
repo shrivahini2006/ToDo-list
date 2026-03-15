@@ -1,0 +1,6 @@
+[Done] Complete Haskell Mini Project | High | 2026-03-17
+[Done] Learn for Class test(Maths) | High | 2026-03-15
+[Pending] Learn for COA Quiz | Medium | 2026-03-15
+[Pending] Complete DAA Mini Project | Medium | 2026-03-18
+[Done] Do COA Case Study | Medium | 2026-03-20
+[Pending] Go Through the PFL mini project Report | Medium | 2026-03-16
